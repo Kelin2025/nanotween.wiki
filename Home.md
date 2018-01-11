@@ -1,8 +1,8 @@
 ## Menu
 [**1. Initialize tween**](https://github.com/Kelin2025/nanotween/wiki/1.-Initialize-tween)  
-[**2. API reference**](https://github.com/Kelin2025/nanotween/wiki/1.-API-reference)  
-[**3. Helper functions**](https://github.com/Kelin2025/nanotween/wiki/2.-Helper-functions)  
-[**4. Easing functions**](https://github.com/Kelin2025/nanotween/wiki/3.-Easing-functions)
+[**2. API reference**](https://github.com/Kelin2025/nanotween/wiki/2.-API-reference)  
+[**3. Helper functions**](https://github.com/Kelin2025/nanotween/wiki/3.-Helper-functions)  
+[**4. Easing functions**](https://github.com/Kelin2025/nanotween/wiki/4.-Easing-functions)
 
 ## Live examples
 You can see some examples I made on codepen:
