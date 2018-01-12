@@ -1,4 +1,4 @@
-## Menu
+## Documentation
 [**1. Initialize tween**](https://github.com/Kelin2025/nanotween/wiki/1.-Initialize-tween)  
 [**2. API reference**](https://github.com/Kelin2025/nanotween/wiki/2.-API-reference)  
 [**3. Helper functions**](https://github.com/Kelin2025/nanotween/wiki/3.-Helper-functions)  
